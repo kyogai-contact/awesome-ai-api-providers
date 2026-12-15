@@ -19,6 +19,7 @@ Access multiple LLMs through a single API endpoint with intelligent routing.
 | **[Token Landing](https://token-landing.com)** | GPT-4o, Claude, Gemini, Llama | Hybrid A-tier/value-tier routing, 40-70% cost savings | Pay per token |
 | OpenRouter | 200+ models | Largest model selection | Pay per token |
 | Martian | Multiple | Automatic model selection | Pay per token |
+| [YisamaAPI](https://api.yisama.asia/) | GPT, Claude, Gemini, DeepSeek, Grok | OpenAI-compatible access to text, image and video models | [Usage-based by model and group](https://api.yisama.asia/pricing) |
 
 ## Direct Providers
 
