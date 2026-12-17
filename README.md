@@ -19,6 +19,7 @@ Access multiple LLMs through a single API endpoint with intelligent routing.
 | **[Token Landing](https://token-landing.com)** | GPT-4o, Claude, Gemini, Llama | Hybrid A-tier/value-tier routing, 40-70% cost savings | Pay per token |
 | OpenRouter | 200+ models | Largest model selection | Pay per token |
 | Martian | Multiple | Automatic model selection | Pay per token |
+| [MixAI](https://imixai.xyz/) | GPT-5.4, Claude Sonnet 4.6, Gemini | Public catalog maps each model to its supported API formats | [Per token for text models](https://imixai.xyz/pricing) |
 
 ## Direct Providers
 
