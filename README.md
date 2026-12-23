@@ -19,6 +19,7 @@ Access multiple LLMs through a single API endpoint with intelligent routing.
 | **[Token Landing](https://token-landing.com)** | GPT-4o, Claude, Gemini, Llama | Hybrid A-tier/value-tier routing, 40-70% cost savings | Pay per token |
 | OpenRouter | 200+ models | Largest model selection | Pay per token |
 | Martian | Multiple | Automatic model selection | Pay per token |
+| [Vooqi (伍六七API)](https://vooqi.xyz/) | Claude, GPT, Gemini | OpenAI-compatible API with API key and model-group management ([docs](https://vooqi.xyz/docs/)) | Usage-based prepaid billing ([current rates](https://vooqi.xyz/model-plaza?embedded=1)) |
 
 ## Direct Providers
 
